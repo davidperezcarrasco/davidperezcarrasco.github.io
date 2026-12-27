@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Completed an academic exchange program at the [University of British Columbia](https://www.ubc.ca/), achieving top grades (A's) in Machine Learning & Data Mining, Relational Databases and Finding Relationships in Data.
+Completed my exchange in Computer Science and Data Science at the [University of British Columbia](https://www.ubc.ca/), with A grades in three of my four courses, including Machine Learning and Data Mining.

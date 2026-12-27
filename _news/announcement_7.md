@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Commenced a research internship at [Universitat Pompeu Fabra's Machine Learning & Artificial Intelligence Research Group](https://www.upf.edu/web/ai-ml), focusing on projects in Reinforcement Learning.
+Joined the [AI and machine learning research group](https://www.upf.edu/web/ai-ml) at Universitat Pompeu Fabra as a Machine Learning Researcher, working on reinforcement learning with linearly solvable Markov decision processes (LMDPs).
