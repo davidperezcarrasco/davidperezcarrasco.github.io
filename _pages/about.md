@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-//subtitle: <a href='#'>Member of the AI & ML Research Group at Universitat Pompeu Fabra. Exchange student at University of British Columbia</a>.
+subtitle: Machine Learning Engineer II at Amazon
 
 profile:
   align: right
@@ -13,14 +13,12 @@ profile:
     <p>davidperezzcarrasco@gmail.com</p>
 
 news: true # includes a list of news items
-selected_papers: false # includes a list of papers marked as "selected={true}"
+selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-Member of the AI & ML Research Group at Universitat Pompeu Fabra. Exchange student at University of British Columbia
+I'm a Machine Learning Engineer in Amazon's customer reviews organization, whose services handle billions of customer interactions a day. Our ML turns customer reviews into product intelligence, from personalized review rankings to AI-generated summaries and insights, helping shoppers make confident purchase decisions. To power those rankings, I built and launched the organization's first real-time ML inference system, the foundation for personalizing reviews to each shopper, which now serves all customers across multiple regions with over a billion in estimated long-term value. Beyond that system, I lead technical direction across our wider review ranking work, with engineering teams, applied science and product. Because shoppers also need ratings they can trust, I built the ML system that decides which product variations share reviews, cutting inappropriate sharing by 43%.
 
-I am a passionate and driven ML/AI researcher with a year of experience in the field of reinforcement learning. As an intern at the [AI & ML research group at Universitat Pompeu Fabra](https://www.upf.edu/web/ai-ml), I developed and evaluated scalable versions of Q-learning and Z-learning algorithms within MDPs and LMDPs, focusing on efficiency and robustness in Grid World environments, achieving up to a 4000-fold speedup over default implementations.
+I have also led high-risk cross-team projects, from a zero-downtime multi-region migration of a business-critical service behind review serving to the organization's Prime Day readiness across ten engineering teams, which led to an uneventful Prime Day. Alongside them, I invest steadily in operational excellence, from improvements that reduce operational load and keep our systems stable to compute optimizations saving more than a million a year. To help the teams around me move faster, I have led AI and agentic development adoption on three teams, where engineering productivity rose by more than half within a year, designing plans and artifacts adopted across the organization, and I have mentored and helped grow several other engineers.
 
-Recently, I completed my [Bachelor's Thesis](https://davidperezcarrasco.github.io/projects/lmdps/), "Efficient Algorithms for Linearly Solvable Markov Decision Processes", under the guidance of [Anders Jonsson](https://www.upf.edu/web/anders-jonsson), head of the research group. My thesis introduces novel embedding techniques for mapping MDPs into LMDPs, enhancing approximation precision by 99.23% over existing baselines. Additionally, I evaluated traditional MDP models against LMDP models, demonstrating superior performance, while developing efficient methods to enhance RL agents' decision-making within the LMDP framework. This research marked the completion of my degree in Mathematical Engineering in Data Science from UPF, where I graduated second in my class.
-
-My interest in ML/AI was sparked during my exchange at the [University of British Columbia](https://www.ubc.ca/), where I took courses on Machine Learning, Artificial Intelligence, Data Science, and Statistics. Fascinated by the potential and challenges of this field, I decided to delve deeper into it, leading me to gain hands-on experience with various [deep learning (DL)](https://davidperezcarrasco.github.io/projects/anomaly_detection/) and [natural language processing (NLP)](https://davidperezcarrasco.github.io/projects/nlp/) projects. My dedication to research is demonstrated by my accelerated academic progress, completing all coursework six months ahead of schedule. This allowed me to fully dedicate myself to research and remain readily available for exciting new opportunities in the ever-evolving realm of AI and ML.
+Before Amazon, I spent over a year as a reinforcement learning researcher at [Universitat Pompeu Fabra](https://www.upf.edu/web/ai-ml). That work led to my bachelor's thesis, ["Efficient Algorithms for Linearly Solvable Markov Decision Processes"](/projects/lmdps/), where I introduced novel embedding techniques that map traditional MDPs to linearly solvable ones (LMDPs), cutting approximation error for deterministic MDPs by 99.23% compared with the existing state-of-the-art baseline, Todorov's embedding. I also co-authored ["Unsupervised Anomaly Detection in Urban Water Networks Using a Hierarchical Deep Learning Model"](/projects/anomaly_detection/), which I presented at IEEE ICMLA 2024 in Miami. Both began during my degree in Mathematical Engineering in Data Science, where I graduated second in my class and spent a semester on exchange at the [University of British Columbia](https://www.ubc.ca/).
