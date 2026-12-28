@@ -497,7 +497,25 @@ footer.sticky-bottom {
         max-width: 100%;
         min-width: 0;
       }
+
+      .cv-org {
+        font-size: 0.95rem;
+        font-weight: bold;
+        color: var(--global-text-color-light);
+
+        a {
+          color: var(--global-theme-color);
+        }
+      }
     }
+  }
+}
+
+html[data-theme="dark"] .cv .card .list-group-item .cv-org {
+  color: #a8a8a8;
+
+  a {
+    color: var(--global-theme-color);
   }
 }
 
