@@ -482,6 +482,20 @@ footer.sticky-bottom {
       .badge {
         color: var(--global-card-bg-color) !important;
         background-color: var(--global-theme-color) !important;
+        white-space: nowrap;
+      }
+
+      > .row > .cv-date {
+        width: auto !important;
+        flex: 0 0 auto;
+        max-width: none;
+      }
+
+      > .row > .cv-date + [class*="col-"] {
+        flex: 1 1 0;
+        width: auto;
+        max-width: 100%;
+        min-width: 0;
       }
     }
   }
