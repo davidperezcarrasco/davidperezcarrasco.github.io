@@ -672,8 +672,12 @@ html[data-theme="dark"] .cv .card .list-group-item .cv-org {
 
   .grid-sizer,
   .grid-item {
-    width: 250px;
+    width: 90vw;
     margin-bottom: 10px;
+
+    @media (min-width: 576px) {
+      width: calc(50% - 5px);
+    }
   }
 
   h2.category {

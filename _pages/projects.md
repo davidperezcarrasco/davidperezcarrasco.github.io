@@ -5,7 +5,7 @@ permalink: /projects/
 description: Research and machine learning projects.
 nav: true
 nav_order: 3
-#display_categories: [Research, Machine Learning, Data Science]
+display_categories: [Research, Machine Learning]
 horizontal: false
 ---
 

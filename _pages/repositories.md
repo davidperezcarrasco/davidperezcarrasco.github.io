@@ -3,7 +3,8 @@ layout: repo_page
 permalink: /repositories/
 title: repositories
 description: #My GitHub profile information and the most relevant repositories.
-nav: true
+nav: false
+sitemap: false
 nav_order: 4
 ---
 
