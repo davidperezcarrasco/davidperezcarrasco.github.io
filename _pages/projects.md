@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Some details about my projects.
+description: Research and machine learning projects.
 nav: true
 nav_order: 3
 #display_categories: [Research, Machine Learning, Data Science]
@@ -41,7 +41,7 @@ horizontal: false
 
 <!-- Display projects without categories -->
 
-{% assign sorted_projects = site.projects | sort: "importance" %}
+{% assign sorted_projects = site.projects | where_exp: "project", "project.hidden != true" | sort: "importance" %}
 
   <!-- Generate cards for each project -->
 

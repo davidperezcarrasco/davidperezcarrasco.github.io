@@ -7,7 +7,7 @@ importance: 1
 category: Research
 ---
 
-As part of my Bachelor's Thesis, I conducted in-depth research on reinforcement learning (RL) algorithms, addressing their scalability and efficiency in large and complex domains. This thesis explores the application of Linearly Solvable Markov Decision Processes (LMDPs) to tackle these challenges. A significant contribution of my work is the development of novel embedding techniques for creating precise and exact mappings between traditional MDPs and LMDPs. These techniques improve the approximation precision by 99.23% over the approach by Todorov, enabling robust and reliable comparisons across the two frameworks, regardless of the problem's definition or the nature of its dynamics.
+As part of my Bachelor's Thesis, I conducted in-depth research on reinforcement learning (RL) algorithms, addressing their scalability and efficiency in large and complex domains. This thesis explores the application of Linearly Solvable Markov Decision Processes (LMDPs) to tackle these challenges. A significant contribution of my work is the development of novel embedding techniques for creating precise and exact mappings between traditional MDPs and LMDPs. These techniques reduce the approximation error for deterministic MDPs by 99.23% compared with the approach by Todorov, enabling robust and reliable comparisons across the two frameworks, regardless of the problem's definition or the nature of its dynamics.
 
 This research evaluates and benchmarks the performance of traditional RL models against algorithms leveraging LMDPs, such as Z-learning, within an adaptable reinforcement learning framework. By implementing scalable and efficient versions of these algorithms, I provide a comprehensive comparison that highlights the advantages of LMDP-based approaches. Additionally, the thesis delves into various factors that enhance the decision-making capabilities of RL agents, such as algorithm design and exploration strategies, demonstrating the superiority of the LMDP framework in multiple settings. Moreover, I developed an [RL simulator](https://github.com/davidperezcarrasco/Efficient-Algorithms-for-Linearly-Solvable-Markov-Decision-Processes) that provides a generalized implementation of MDP and LMDP frameworks. This simulator supports optimized core methods and seamless integration with repositories like Minigrid and Gymnasium, allowing researchers to easily extend and apply it to diverse problem definitions without the need to build custom solutions.
 
@@ -134,7 +134,7 @@ To apply this in the desired direction, the LMDP dynamics must be known, which d
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-9">
-        {% include figure.liquid loading="eager" path="assets/img/lmdps/deterministic-mdp-embedding-spa.png" title="Embedding of deterministic MDP into LMDP" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/lmdps/deterministic-mdp-embedding-mse.png" title="Embedding of deterministic MDP into LMDP" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption text-center">
@@ -180,11 +180,11 @@ Binary Search (BS) can be employed to solve this minimization problem. However, 
     Deterministic MDP Embedding Approximations Comparison
 </div>
 
-All TS, BS and SPA methods outperformed the baseline's Todorov's Embedding (TE) method, with TS and BS reaching the same $$R^2$$, but a marginally better MSE for TS ($$0.1525$$ against $$0.1527$$). TE achieved an MSE of $$19.8$$, meaning our novel approach outperforms Todorov's embedding precision for a deterministic MDP by $$99.23\%$$. This difference is pronounced in larger settings, where our method still performs considerably well with an $$R^2=0.9917$$ while TE decays to $$R^2=0.1996$$, a significant difference. Furthermore, TS maintains consistent high precision while increasing the problem's size, while TE's accuracy diminishes significantly, showcasing the scalability and robustness of our method.
+All TS, BS and SPA methods outperformed the baseline's Todorov's Embedding (TE) method, with TS and BS reaching the same $$R^2$$, but a marginally better MSE for TS ($$0.1525$$ against $$0.1527$$). TE achieved an MSE of $$19.8$$, meaning our novel approach reduces the approximation error of Todorov's embedding for a deterministic MDP by $$99.23\%$$. This difference is pronounced in larger settings, where our method still performs considerably well with an $$R^2=0.9917$$ while TE decays to $$R^2=0.1996$$, a significant difference. Furthermore, TS maintains consistent high precision while increasing the problem's size, while TE's accuracy diminishes significantly, showcasing the scalability and robustness of our method.
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-12">
-        {% include figure.liquid loading="eager" path="assets/img/lmdps/deterministic-mdp-embedding-scatter-large.png" title="PDeterministic MDP Embedding Methodologies Comparison in large settings" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/lmdps/deterministic-mdp-embedding-scatter-large.png" title="Deterministic MDP Embedding Methodologies Comparison in large settings" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption text-center">
@@ -193,7 +193,7 @@ All TS, BS and SPA methods outperformed the baseline's Todorov's Embedding (TE) 
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-12">
-        {% include figure.liquid loading="eager" path="assets/img/lmdps/deterministic-mdp-embedding-mse" title="Deterministic MDP Embedding Methodologies MSE comparison" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/lmdps/deterministic-mdp-embedding-mse.png" title="Deterministic MDP Embedding Methodologies MSE comparison" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">

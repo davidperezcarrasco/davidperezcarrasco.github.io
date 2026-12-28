@@ -5,6 +5,8 @@ description: Oracle-based football database with advanced SQL for CRUD operation
 img: assets/img/db-er.png
 importance: 6
 category: Data Science
+hidden: true
+sitemap: false
 ---
 
 [This project](https://github.com/davidperezcarrasco/Football-Data-App-with-Oracle-SQL-Java-and-PHP) delves into the heart of football data, constructing a comprehensive relational database management system tailored for in-depth analysis. Oracle, a leading database engine, provides the project's foundation, ensuring efficient data storage, retrieval, and manipulation for building a rich football data repository. The user interface and backend logic leverage Java and PHP, offering a user-friendly experience for data interaction and exploration.

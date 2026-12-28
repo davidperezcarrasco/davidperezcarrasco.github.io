@@ -7,7 +7,7 @@ importance: 3
 category: Machine Learning
 ---
 
-[This project](https://github.com/davidperezcarrasco/Sentiment-Analysis-and-RAG-with-LLMs-and-Transformers) focuses on implementing a comprehensive Natural Language Processing (NLP) pipeline for sentiment analysis and etrieval-Augmented Generation (RAG) using state-of-the-art transformer models. The system accepts text or audio input, converts the audio to text, predicts sentiment labels with a fine-tuned BERT text classification model, retrieves similar comments using cosine similarity from Hugging Face encodings, and generates summaries using a Mistral Face large language model (LLM). The integration of these components showcases advanced NLP techniques, including sentiment analysis, contextual embeddings, and prompt engineering, within a seamless and interactive web interface.
+[This project](https://github.com/davidperezcarrasco/Sentiment-Analysis-and-RAG-with-LLMs-and-Transformers) focuses on implementing a comprehensive Natural Language Processing (NLP) pipeline for sentiment analysis and Retrieval-Augmented Generation (RAG) using state-of-the-art transformer models. The system accepts text or audio input, converts the audio to text, predicts sentiment labels with a fine-tuned BERT text classification model, retrieves similar comments using cosine similarity from Hugging Face encodings, and generates summaries using a Mistral large language model (LLM). The integration of these components showcases advanced NLP techniques, including sentiment analysis, contextual embeddings, and prompt engineering, within a seamless and interactive web interface.
 
 ## Sentiment Analysis with BERT's Fine Tuning
 
@@ -77,7 +77,7 @@ We experimented with two large language models: [Mistral 7B](https://mistral.ai/
         </div>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/nlp/four-shot" title="Four-Shot Summarization" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/nlp/four-shot.png" title="Four-Shot Summarization" class="img-fluid rounded z-depth-1" %}
         <div class="caption">
             Four-Shot Summarization
         </div>
@@ -92,9 +92,9 @@ The project also incorporates Automatic Speech Recognition (ASR) using [OpenAI's
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-12">
-        {% include figure.liquid loading="eager" path="assets/img/nlp/output_asr.png" title="Sentiment Analysis and Retrieval-Augmented Generation from a text input" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/nlp/output_asr.png" title="Sentiment Analysis and Retrieval-Augmented Generation from an audio input" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
-    Sentiment Analysis and Retrieval-Augmented Generation from a text input
+    Sentiment Analysis and Retrieval-Augmented Generation from an audio input
 </div>

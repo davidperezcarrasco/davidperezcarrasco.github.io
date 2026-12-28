@@ -1,16 +1,20 @@
 ---
 layout: page
-title: Anomaly Detection Hierarchical Deep Learning Model
-description: Hierarchical Deep Learning model for anomaly detection in water consumption data, presented with an interactive web visualization.
+title: Hierarchical Deep Learning Model for Anomaly Detection
+description: Hierarchical deep learning model for anomaly detection in water consumption data, published at IEEE ICMLA 2024.
 img: assets/img/Map.jpg
 importance: 2
 category: Research
 ---
 
+*G. Escriba\*, D. Pérez\*, N. Vila\*, D. Marín and M. Oliver, "Unsupervised Anomaly Detection in Urban Water Networks Using a Hierarchical Deep Learning Model", 2024 International Conference on Machine Learning and Applications (ICMLA), Miami, pp. 182-189. \*Equal contribution. [DOI](https://doi.org/10.1109/ICMLA61862.2024.00031).*
+
 Water distribution networks in urban environments face the crucial challenge of detecting anomalies like leaks, excessive consumption, or meter errors. These anomalies often go unnoticed until significant water loss occurs. This project tackles this critical issue by presenting a novel, adaptable deep learning meta-model specifically designed for anomaly detection in water meter data.
 
 ### Paper
 <object data="/assets/pdf/anomaly-detection/paper.pdf" width="100%" height="800" type='application/pdf'></object>
+
+<p class="small">© 2024 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.</p>
 
 ### Leveraging Deep Learning for Time Series
 
@@ -52,10 +56,10 @@ The synergy between these components lies at the heart of the model's power. The
 
 <div class="row justify-content-sm-center">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/anomaly_visualization.png" title="LSTM consumption predictions and detected anomalies for a unique time serie" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/anomaly_visualization.png" title="LSTM consumption predictions and detected anomalies for a single time series" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/ab-tranviz.png" title="Transformer consumption predictions and detected anomalies for a unique time serie" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/ab-tranviz.png" title="Transformer consumption predictions and detected anomalies for a single time series" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">

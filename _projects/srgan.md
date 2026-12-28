@@ -18,7 +18,7 @@ This project delves into the realm of Image Super-Resolution (SR), a technique f
     SRGAN Architecture
 </div>
 
-For training and evaluation, we utilize the [DIV2K dataset](https://data.vision.ee.ethz.ch/cvl/DIV2K/), containing a rich collection of high-quality images. To prepare the data, we apply various transformations that augment the training set and enhance modelgeneralizability. Our network is designed to achieve a 4x upscaling factor, effectively quadrupling the resolution of the input LR image.
+For training and evaluation, we utilize the [DIV2K dataset](https://data.vision.ee.ethz.ch/cvl/DIV2K/), containing a rich collection of high-quality images. To prepare the data, we apply various transformations that augment the training set and enhance model generalizability. Our network is designed to achieve a 4x upscaling factor, effectively quadrupling the resolution of the input LR image.
 
 ### Network Architecture and Training Details
 
@@ -93,7 +93,7 @@ To further assess our model's performance, we directly compare its generated ima
         {% include figure.liquid loading="eager" path="assets/img/srgan-benchmark-blur2.png" title="Super Resolution Generated Image from Baseline SRGAN Architecture" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/srgan-sr" title="Super Resolution Generated Image from our SRGAN Architecture" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/srgan-sr.png" title="Super Resolution Generated Image from our SRGAN Architecture" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
