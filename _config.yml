@@ -8,10 +8,10 @@ middle_name: ""
 last_name: "Pérez Carrasco"
 email: davidperezzcarrasco@gmail.com
 description: >
-   David Pérez Carrasco, Machine Learning Engineer II at Amazon in Barcelona. Real-time ML inference, personalization and large-scale ML pipelines for customer reviews. Former reinforcement learning researcher and IEEE ICMLA 2024 author.
+  David Pérez Carrasco, Machine Learning Engineer II at Amazon in Barcelona. Real-time ML inference, personalization and large-scale ML pipelines for customer reviews. Former reinforcement learning researcher and IEEE ICMLA 2024 author.
 footer_text: >
-   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
+  Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
+  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: machine learning, machine learning engineer, personalization, ranking, recommender systems, reinforcement learning, deep learning, LLMs
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
