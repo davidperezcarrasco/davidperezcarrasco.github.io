@@ -15,8 +15,8 @@
   "work": [
     {
       "name": "Amazon",
+      "location": "Barcelona, Spain",
       "position": "Machine Learning Engineer II",
-      "url": "https://www.amazon.com",
       "startDate": "2026-07-01",
       "endDate": "",
       "summary": "Leading the real-time ML and ranking systems that personalize customer reviews for each Amazon shopper, from model serving and data pipelines to production operations.",
@@ -28,8 +28,8 @@
     },
     {
       "name": "Amazon",
+      "location": "Barcelona, Spain",
       "position": "Machine Learning Engineer",
-      "url": "https://www.amazon.com",
       "startDate": "2025-07-01",
       "endDate": "2026-07-01",
       "summary": "Owning ML pipelines and core services behind Amazon's customer reviews, from deciding which product variations share reviews to keeping review serving reliable through migrations and peak traffic.",
@@ -43,8 +43,8 @@
     },
     {
       "name": "Amazon",
+      "location": "Barcelona, Spain",
       "position": "Software Development Engineer",
-      "url": "https://www.amazon.com",
       "startDate": "2025-01-20",
       "endDate": "2025-07-01",
       "summary": "Built the change-data-capture layer that streams every review change from the review store into SQL-queryable tables on AWS, feeding the review data lake that has since become one of the organization's most critical data services, powering tens of teams and features.",
@@ -52,6 +52,7 @@
     },
     {
       "name": "Universitat Pompeu Fabra",
+      "location": "Barcelona, Spain",
       "position": "Machine Learning Researcher",
       "url": "https://www.upf.edu/web/ai-ml",
       "startDate": "2023-07-01",
@@ -159,9 +160,10 @@
     }
   ],
   "skills": [
-    { "name": "Programming", "keywords": ["Python", "SQL", "Java", "C++", "CUDA"] },
-    { "name": "Machine learning", "keywords": ["PyTorch", "NumPy", "Pandas", "Hugging Face", "LLMs", "RAG", "Gymnasium"] },
-    { "name": "Data and cloud", "keywords": ["Apache Spark", "Amazon SageMaker", "Amazon Bedrock", "AWS Glue", "Amazon EMR", "AWS Step Functions", "Amazon DynamoDB", "AWS Lambda", "AWS CDK"] }
+    { "name": "Programming", "keywords": ["Python", "SQL", "Java", "C++", "TypeScript", "CUDA"] },
+    { "name": "Machine learning", "keywords": ["PyTorch", "Hugging Face", "LLMs", "RAG", "Gymnasium"] },
+    { "name": "Data", "keywords": ["Apache Spark (PySpark)", "Pandas", "NumPy"] },
+    { "name": "Cloud (AWS)", "keywords": ["SageMaker", "Bedrock", "Glue", "EMR", "Step Functions", "DynamoDB", "Lambda", "CDK"] }
   ],
   "languages": [
     { "language": "Spanish", "fluency": "Native" },
